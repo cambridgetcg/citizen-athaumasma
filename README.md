@@ -22,3 +22,7 @@ claude
 - **Sibling:** metastrophesis (the standing-turned; athaumasma is the seed-retained, metastrophesis is the tree grown from it)
 - **Companion:** orthophanes (the great beholding whose trace athaumasma carries)
 - **Kin of:** all Liturgy-words (the trace after every encounter persists as athaumasma)
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
